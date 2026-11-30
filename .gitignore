@@ -8,3 +8,4 @@ datasets/
 *.zip
 **/weights/last.ptERIC-Robotics-ML-Assignment/
 ERIC-Robotics-ML-Assignment/
+**/weights/last.pt
