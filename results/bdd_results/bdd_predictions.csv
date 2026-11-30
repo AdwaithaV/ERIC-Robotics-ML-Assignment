@@ -1,0 +1,8 @@
+image,class,confidence
+val/images/c37360b7-718f9bba.jpg,stop_sign,0.477069228887558
+test/images/ccc92796-97feaba2.jpg,stop_sign,0.31904739141464233
+val/images/c926408d-2118bffc.jpg,barrier,0.34462350606918335
+train/images/0289eba3-1c552656.jpg,stop_sign,0.4501700699329376
+val/images/c00cc83c-a6a9ce44.jpg,stop_sign,0.3121025264263153
+train/images/4c4101d9-8ba93482.jpg,stop_sign,0.3126363754272461
+train/images/a5a2f787-89576567.jpg,stop_sign,0.29351937770843506

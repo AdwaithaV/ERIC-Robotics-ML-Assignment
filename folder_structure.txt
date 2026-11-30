@@ -1,0 +1,390 @@
+Folder PATH listing
+Volume serial number is F200-6AAA
+C:.
+³   architecture_comparison.csv
+³   bdd_visualization.png
+³   benchmark_results.csv
+³   data.yaml
+³   detection_results.png
+³   distance_visualization.png
+³   folder_structure.txt
+³   optimization_accuracy.csv
+³   test_metrics.json
+³   
+ÃÄÄÄmodels
+³   ÀÄÄÄoptimized_models
+³           baseline_fp32.pt
+³           model_fp16.engine
+³           model_fp32.onnx
+³           model_int8.engine
+³           pruned_30.pt
+³           
+ÃÄÄÄresults
+³   ÃÄÄÄbdd_results
+³   ³       000_a2f733fe-9c395944.jpg
+³   ³       001_efda24be-07740e63.jpg
+³   ³       002_d2c32ebe-c8706c23.jpg
+³   ³       003_c3aca55d-61d72a19.jpg
+³   ³       004_28e205ef-a0699057.jpg
+³   ³       005_1f30768a-32334c56.jpg
+³   ³       006_17d4f1b8-3e3b9bae.jpg
+³   ³       007_f96955ce-28f62d88.jpg
+³   ³       008_c1f8d9b3-c550f84e.jpg
+³   ³       009_ed01c727-6b0df8f5.jpg
+³   ³       010_aeeb8a7d-5760bea8.jpg
+³   ³       011_c37360b7-718f9bba.jpg
+³   ³       012_837da339-99bbeed2.jpg
+³   ³       013_e822bbc5-a59fd51f.jpg
+³   ³       014_929faa5d-013df7af.jpg
+³   ³       015_59a967e8-e68b152c.jpg
+³   ³       016_d4e4ad07-deef26ec.jpg
+³   ³       017_d449e273-62ff6d34.jpg
+³   ³       018_ea1dce62-9fc8f326.jpg
+³   ³       019_166cdf63-d7665336.jpg
+³   ³       020_1afb0a1d-8532b6d9.jpg
+³   ³       021_75e66365-1bbc19fa.jpg
+³   ³       022_969f2c2a-57fe7630.jpg
+³   ³       023_d33f0c00-18add0ab.jpg
+³   ³       024_88c5daf5-64864985.jpg
+³   ³       025_0fdb3d0c-2ca7304e.jpg
+³   ³       026_bba9d58b-18c62a06.jpg
+³   ³       027_a61393cf-06d81ef4.jpg
+³   ³       028_b685eb37-dc649de0.jpg
+³   ³       029_835a555b-3e154c1a.jpg
+³   ³       030_58f3ffa9-723d5ecc.jpg
+³   ³       031_16e1d11c-e2dfe880.jpg
+³   ³       032_6306ed80-c23d00c3.jpg
+³   ³       033_921e21e6-4ad0bd44.jpg
+³   ³       034_29edfba4-01414cea.jpg
+³   ³       035_ccc92796-97feaba2.jpg
+³   ³       036_c926408d-2118bffc.jpg
+³   ³       037_0289eba3-1c552656.jpg
+³   ³       038_b577827c-006a84cc.jpg
+³   ³       039_59e0b7c7-25a7f6cb.jpg
+³   ³       040_3e9463b6-fc073d20.jpg
+³   ³       041_29d9784c-27112a4d.jpg
+³   ³       042_0104f3cf-0dbe2960.jpg
+³   ³       043_155c545d-df6ba87e.jpg
+³   ³       044_3d46ebc7-f7c70a0f.jpg
+³   ³       045_ece64c9a-67fce26e.jpg
+³   ³       046_e9da9593-5386268d.jpg
+³   ³       047_4c2e602e-95d73820.jpg
+³   ³       048_eb177707-67fad84b.jpg
+³   ³       049_451a18d3-e57f45e8.jpg
+³   ³       050_3fda6604-63efb46a.jpg
+³   ³       051_972ab398-92aaacb9.jpg
+³   ³       052_25574c87-60b4d760.jpg
+³   ³       053_d8ce5656-ff346d8a.jpg
+³   ³       054_c00cc83c-a6a9ce44.jpg
+³   ³       055_669b23d1-300df333.jpg
+³   ³       056_802d8d74-4d6be781.jpg
+³   ³       057_f456db39-4906901a.jpg
+³   ³       058_4bbc0de4-5729d417.jpg
+³   ³       059_e5702ae4-5139ddc2.jpg
+³   ³       060_85944b35-74fd1590.jpg
+³   ³       061_2efc2cb4-dc983788.jpg
+³   ³       062_9f68b0a6-0e841fc8.jpg
+³   ³       063_9c1467dc-5691cfb6.jpg
+³   ³       064_45fb8172-f4315665.jpg
+³   ³       065_8e04a57c-2d396c95.jpg
+³   ³       066_0d56a2c2-c244cb4c.jpg
+³   ³       067_b7910b55-a1ab1901.jpg
+³   ³       068_e2334bcc-d2424e7b.jpg
+³   ³       069_d9b73e26-04a33d71.jpg
+³   ³       070_a9bdead3-204e7f44.jpg
+³   ³       071_197451f3-0bf4a82c.jpg
+³   ³       072_2dbb8127-729e30a8.jpg
+³   ³       073_e5d7562e-bb3137bb.jpg
+³   ³       074_1b05d962-ab15eec8.jpg
+³   ³       075_ec6edb5d-f9a36d8a.jpg
+³   ³       076_4c4101d9-8ba93482.jpg
+³   ³       077_29dedfb6-c3993ef6.jpg
+³   ³       078_649871bd-15d1346f.jpg
+³   ³       079_a1acfdb8-b723b78a.jpg
+³   ³       080_47095345-9a1ddf42.jpg
+³   ³       081_038c1daf-f6f507ff.jpg
+³   ³       082_48f431bd-1d3c81ef.jpg
+³   ³       083_43d65cac-5671c3b0.jpg
+³   ³       084_1371d04a-2b4c8f1d.jpg
+³   ³       085_accf09f8-5098c4f4.jpg
+³   ³       086_26291d5e-ef5b2bc4.jpg
+³   ³       087_b6b047b4-3fccc761.jpg
+³   ³       088_b109732d-2ceb46ac.jpg
+³   ³       089_a5a2f787-89576567.jpg
+³   ³       090_e2c66438-37e06961.jpg
+³   ³       091_98d77a2f-fe7db5c1.jpg
+³   ³       092_a1647a2d-6331f9af.jpg
+³   ³       093_067ebca1-8a3387bf.jpg
+³   ³       094_7f79154c-12be640f.jpg
+³   ³       095_bfe2b817-8501bdbe.jpg
+³   ³       096_1f2ccb3c-883d1687.jpg
+³   ³       097_03bdc5a9-2a8fc5ad.jpg
+³   ³       098_678b7e0b-fcafbf82.jpg
+³   ³       099_4c0dee56-20212ed6.jpg
+³   ³       bdd_predictions.csv
+³   ³       
+³   ÃÄÄÄdistance_results
+³   ³       distance_estimates.csv
+³   ³       rod_IMG_19241.jpg
+³   ³       rod_IMG_19261.jpg
+³   ³       rod_IMG_19513.jpg
+³   ³       rod_IMG_19904.jpg
+³   ³       rod_IMG_19905.jpg
+³   ³       rod_IMG_19906.jpg
+³   ³       rod_IMG_19909.jpg
+³   ³       rod_IMG_19910.jpg
+³   ³       rod_IMG_19911.jpg
+³   ³       rod_IMG_19912.jpg
+³   ³       rod_IMG_19913.jpg
+³   ³       rod_IMG_19914.jpg
+³   ³       rod_IMG_19915.jpg
+³   ³       rod_IMG_19916.jpg
+³   ³       rod_IMG_19917.jpg
+³   ³       rod_IMG_19921.jpg
+³   ³       rod_IMG_19925.jpg
+³   ³       rod_IMG_19926.jpg
+³   ³       rod_IMG_19929.jpg
+³   ³       rod_IMG_19930.jpg
+³   ³       rod_IMG_19931.jpg
+³   ³       rod_IMG_19932.jpg
+³   ³       rod_IMG_19933.jpg
+³   ³       rod_IMG_19934.jpg
+³   ³       rod_IMG_19935.jpg
+³   ³       rod_IMG_19936.jpg
+³   ³       rod_IMG_19937.jpg
+³   ³       rod_IMG_19938.jpg
+³   ³       rod_IMG_19939.jpg
+³   ³       rod_IMG_19940.jpg
+³   ³       rod_IMG_19951.jpg
+³   ³       rod_IMG_19992.jpg
+³   ³       rod_IMG_19993.jpg
+³   ³       rod_IMG_20033.jpg
+³   ³       rod_IMG_20034.jpg
+³   ³       rod_IMG_20047.jpg
+³   ³       rod_IMG_20048.jpg
+³   ³       rod_IMG_20064.jpg
+³   ³       rod_IMG_20065.jpg
+³   ³       rod_IMG_20066.jpg
+³   ³       rod_IMG_20067.jpg
+³   ³       rod_IMG_20068.jpg
+³   ³       rod_IMG_20069.jpg
+³   ³       rod_IMG_20070.jpg
+³   ³       rod_IMG_20071.jpg
+³   ³       rod_IMG_20072.jpg
+³   ³       rod_IMG_20073.jpg
+³   ³       rod_IMG_20074.jpg
+³   ³       rod_IMG_20075.jpg
+³   ³       rod_IMG_20076.jpg
+³   ³       rod_IMG_20077.jpg
+³   ³       rod_IMG_20078.jpg
+³   ³       rod_IMG_20079.jpg
+³   ³       rod_IMG_20087.jpg
+³   ³       rod_IMG_20204.jpg
+³   ³       rod_IMG_20304.jpg
+³   ³       rod_IMG_20387.jpg
+³   ³       rod_IMG_20502.jpg
+³   ³       rod_IMG_20503.jpg
+³   ³       rod_IMG_20506.jpg
+³   ³       rod_IMG_20507.jpg
+³   ³       rod_IMG_20508.jpg
+³   ³       rod_IMG_20509.jpg
+³   ³       rod_IMG_20520.jpg
+³   ³       rod_IMG_20521.jpg
+³   ³       rod_IMG_20522.jpg
+³   ³       rod_IMG_20523.jpg
+³   ³       rod_IMG_20524.jpg
+³   ³       rod_IMG_20525.jpg
+³   ³       rod_IMG_20526.jpg
+³   ³       rod_IMG_20527.jpg
+³   ³       rod_IMG_20529.jpg
+³   ³       rod_IMG_20530.jpg
+³   ³       rod_IMG_20531.jpg
+³   ³       rod_IMG_20532.jpg
+³   ³       rod_IMG_20534.jpg
+³   ³       rod_IMG_20535.jpg
+³   ³       rod_IMG_20536.jpg
+³   ³       rod_IMG_20538.jpg
+³   ³       rod_IMG_20539.jpg
+³   ³       rod_IMG_20540.jpg
+³   ³       rod_IMG_20541.jpg
+³   ³       rod_IMG_20542.jpg
+³   ³       rod_IMG_20543.jpg
+³   ³       rod_IMG_20544.jpg
+³   ³       rod_IMG_20545.jpg
+³   ³       rod_IMG_20546.jpg
+³   ³       rod_IMG_20547.jpg
+³   ³       rod_IMG_20548.jpg
+³   ³       rod_IMG_20549.jpg
+³   ³       rod_IMG_20550.jpg
+³   ³       rod_IMG_20551.jpg
+³   ³       rod_IMG_20552.jpg
+³   ³       rod_IMG_20553.jpg
+³   ³       rod_IMG_20554.jpg
+³   ³       rod_IMG_20555.jpg
+³   ³       rod_IMG_20558.jpg
+³   ³       rod_IMG_20559.jpg
+³   ³       rod_IMG_20560.jpg
+³   ³       rod_IMG_20561.jpg
+³   ³       rod_IMG_20562.jpg
+³   ³       rod_IMG_20563.jpg
+³   ³       rod_IMG_20565.jpg
+³   ³       rod_IMG_20566.jpg
+³   ³       rod_IMG_20568.jpg
+³   ³       rod_IMG_20569.jpg
+³   ³       rod_IMG_20570.jpg
+³   ³       rod_IMG_20610.jpg
+³   ³       sign_road22.png
+³   ³       sign_road270.png
+³   ³       sign_road306.png
+³   ³       sign_road323.png
+³   ³       sign_road339.png
+³   ³       sign_road374.png
+³   ³       sign_road62.png
+³   ³       sign_road631.png
+³   ³       sign_road635.png
+³   ³       sign_road75.png
+³   ³       sign_road83.png
+³   ³       sign_road873.png
+³   ³       sign_road90.png
+³   ³       
+³   ÃÄÄÄevaluation
+³   ³   ÀÄÄÄfinal_test
+³   ³           BoxF1_curve.png
+³   ³           BoxPR_curve.png
+³   ³           BoxP_curve.png
+³   ³           BoxR_curve.png
+³   ³           confusion_matrix.png
+³   ³           confusion_matrix_normalized.png
+³   ³           val_batch0_labels.jpg
+³   ³           val_batch0_pred.jpg
+³   ³           val_batch1_labels.jpg
+³   ³           val_batch1_pred.jpg
+³   ³           val_batch2_labels.jpg
+³   ³           val_batch2_pred.jpg
+³   ³           
+³   ÃÄÄÄgeometry_results
+³   ³       epipolar_lines.png
+³   ³       fundamental_matrix.npy
+³   ³       homography.npy
+³   ³       homography_matches.png
+³   ³       optical_flow.png
+³   ³       stereo_depth.png
+³   ³       
+³   ÀÄÄÄoptimization_eval
+³       ÃÄÄÄFP16
+³       ³       BoxF1_curve.png
+³       ³       BoxPR_curve.png
+³       ³       BoxP_curve.png
+³       ³       BoxR_curve.png
+³       ³       confusion_matrix.png
+³       ³       confusion_matrix_normalized.png
+³       ³       val_batch0_labels.jpg
+³       ³       val_batch0_pred.jpg
+³       ³       val_batch1_labels.jpg
+³       ³       val_batch1_pred.jpg
+³       ³       val_batch2_labels.jpg
+³       ³       val_batch2_pred.jpg
+³       ³       
+³       ÃÄÄÄFP32
+³       ³       BoxF1_curve.png
+³       ³       BoxPR_curve.png
+³       ³       BoxP_curve.png
+³       ³       BoxR_curve.png
+³       ³       confusion_matrix.png
+³       ³       confusion_matrix_normalized.png
+³       ³       val_batch0_labels.jpg
+³       ³       val_batch0_pred.jpg
+³       ³       val_batch1_labels.jpg
+³       ³       val_batch1_pred.jpg
+³       ³       val_batch2_labels.jpg
+³       ³       val_batch2_pred.jpg
+³       ³       
+³       ÃÄÄÄINT8
+³       ³       BoxF1_curve.png
+³       ³       BoxPR_curve.png
+³       ³       BoxP_curve.png
+³       ³       BoxR_curve.png
+³       ³       confusion_matrix.png
+³       ³       confusion_matrix_normalized.png
+³       ³       val_batch0_labels.jpg
+³       ³       val_batch0_pred.jpg
+³       ³       val_batch1_labels.jpg
+³       ³       val_batch1_pred.jpg
+³       ³       val_batch2_labels.jpg
+³       ³       val_batch2_pred.jpg
+³       ³       
+³       ÀÄÄÄpruned_30
+³               BoxF1_curve.png
+³               BoxPR_curve.png
+³               BoxP_curve.png
+³               BoxR_curve.png
+³               confusion_matrix.png
+³               confusion_matrix_normalized.png
+³               val_batch0_labels.jpg
+³               val_batch0_pred.jpg
+³               val_batch1_labels.jpg
+³               val_batch1_pred.jpg
+³               val_batch2_labels.jpg
+³               val_batch2_pred.jpg
+³               
+ÀÄÄÄtraining
+    ÃÄÄÄeric_robotics_v3
+    ³   ³   args.yaml
+    ³   ³   BoxF1_curve.png
+    ³   ³   BoxPR_curve.png
+    ³   ³   BoxP_curve.png
+    ³   ³   BoxR_curve.png
+    ³   ³   confusion_matrix.png
+    ³   ³   confusion_matrix_normalized.png
+    ³   ³   labels.jpg
+    ³   ³   results.csv
+    ³   ³   results.png
+    ³   ³   train_batch0.jpg
+    ³   ³   train_batch1.jpg
+    ³   ³   train_batch2.jpg
+    ³   ³   train_batch540.jpg
+    ³   ³   train_batch541.jpg
+    ³   ³   train_batch542.jpg
+    ³   ³   val_batch0_labels.jpg
+    ³   ³   val_batch0_pred.jpg
+    ³   ³   val_batch1_labels.jpg
+    ³   ³   val_batch1_pred.jpg
+    ³   ³   val_batch2_labels.jpg
+    ³   ³   val_batch2_pred.jpg
+    ³   ³   
+    ³   ÀÄÄÄweights
+    ³           best.engine
+    ³           best.fp16.onnx
+    ³           best.int8.onnx
+    ³           best.onnx
+    ³           best.pt
+    ³           last.pt
+    ³           
+    ÀÄÄÄyolo11n_comparison
+        ³   args.yaml
+        ³   BoxF1_curve.png
+        ³   BoxPR_curve.png
+        ³   BoxP_curve.png
+        ³   BoxR_curve.png
+        ³   confusion_matrix.png
+        ³   confusion_matrix_normalized.png
+        ³   labels.jpg
+        ³   results.csv
+        ³   results.png
+        ³   train_batch0.jpg
+        ³   train_batch1.jpg
+        ³   train_batch2.jpg
+        ³   train_batch540.jpg
+        ³   train_batch541.jpg
+        ³   train_batch542.jpg
+        ³   val_batch0_labels.jpg
+        ³   val_batch0_pred.jpg
+        ³   val_batch1_labels.jpg
+        ³   val_batch1_pred.jpg
+        ³   val_batch2_labels.jpg
+        ³   val_batch2_pred.jpg
+        ³   
+        ÀÄÄÄweights
+                best.pt
+                last.pt
+                
