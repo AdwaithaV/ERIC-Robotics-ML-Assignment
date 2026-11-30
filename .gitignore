@@ -6,4 +6,5 @@ __pycache__/
 .env
 datasets/
 *.zip
-**/weights/last.pt
+**/weights/last.ptERIC-Robotics-ML-Assignment/
+ERIC-Robotics-ML-Assignment/
