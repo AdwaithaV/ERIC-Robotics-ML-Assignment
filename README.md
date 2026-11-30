@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Road Obstacle Detection and Distance Estimation
 
 ### ERIC Robotics — Machine Learning Technical Assignment
